@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hermes 运行状态</title>
+<style>
+  :root {
+    --bg:#0a0a0c; --fg:#f5f5f7; --dim:#98989d; --line:rgba(255,255,255,.08);
+    --glass:rgba(255,255,255,.055);
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; padding:48px 24px; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC",
+      "Helvetica Neue",Inter,"Noto Sans SC",sans-serif;
+    -webkit-font-smoothing:antialiased; min-height:100vh;
+  }
+  .wrap { max-width:960px; margin:0 auto; }
+  h1 { font-size:26px; font-weight:600; letter-spacing:-.02em; margin:0 0 6px; }
+  .sub { color:var(--dim); font-size:13px; margin-bottom:32px; }
+  .sub b { color:#30d158; font-weight:500; }
+  .grid { display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); }
+  .card {
+    background:var(--glass); border:1px solid var(--line); border-radius:16px;
+    padding:20px 22px; backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px);
+  }
+  .card .num { font-size:38px; font-weight:600; letter-spacing:-.03em; line-height:1.1; }
+  .card .lbl { font-size:13px; color:var(--fg); margin-top:6px; }
+  .card .hint { font-size:11px; color:var(--dim); margin-top:3px; }
+  .card.live .num { color:#5ac8fa; }
+  .row { margin-top:14px; }
+  .stats { display:flex; gap:26px; flex-wrap:wrap; }
+  .stat b { display:block; font-size:24px; font-weight:600; letter-spacing:-.02em; }
+  .stat span { font-size:11px; color:var(--dim); }
+  .pill {
+    display:inline-flex; align-items:center; gap:7px; margin:0 8px 8px 0;
+    padding:5px 12px; border-radius:999px; background:var(--glass);
+    border:1px solid var(--line); font-size:12px; color:var(--dim);
+  }
+  .pill b { color:var(--fg); font-weight:600; }
+  ul { list-style:none; margin:0; padding:0; }
+  li {
+    display:flex; align-items:center; gap:10px; padding:8px 0;
+    border-bottom:1px solid rgba(255,255,255,.05); font-size:13px;
+  }
+  li:last-child { border-bottom:none; }
+  .dot { width:7px; height:7px; border-radius:50%; flex:none; }
+  .ev { flex:1; }
+  .tool { color:var(--dim); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; }
+  .ts { color:var(--dim); font-size:11px; }
+  .foot { margin-top:28px; color:var(--dim); font-size:11px; line-height:1.8; }
+  .foot code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Hermes 运行状态</h1>
+  <div class="sub">
+    最近更新 <b>28 秒前</b>
+    
+  </div>
+
+  <div class="grid">
+    <div class="card live">
+      <div class="num">1</div>
+      <div class="lbl">什么在跑</div>
+      <div class="hint">QQ 已跑 28 秒前</div>
+    </div>
+    
+    <div class="card wait">
+      <div class="num" style="color:#ff453a">1</div>
+      <div class="lbl">什么需要批准</div>
+      <div class="hint">待你放行的副作用请求</div>
+    </div>
+    <div class="card wait">
+      <div class="num" style="color:#30d158">0</div>
+      <div class="lbl">什么在等我</div>
+      <div class="hint">已向你提问、等回答的事项</div>
+    </div>
+    <div class="card wait">
+      <div class="num" style="color:#30d158">0</div>
+      <div class="lbl">什么被堵住了</div>
+      <div class="hint">被卡住的看板任务</div>
+    </div>
+  </div>
+
+  <div class="card row">
+    <div class="stats">
+      <div class="stat"><b>4</b><span>今日轮次</span></div>
+      <div class="stat"><b>0</b><span>今日会话</span></div>
+      <div class="stat"><b>0</b><span>忙碌分钟</span></div>
+    </div>
+    <div style="margin-top:16px"><span class="pill">QQ<b>3</b></span><span class="pill">微信<b>1</b></span></div>
+  </div>
+
+  <div class="card row">
+    <div class="lbl" style="margin-bottom:10px">近期事件</div>
+    <ul><li><span class="dot" style="background:#5ac8fa"></span><span class="ev">轮次开始</span><span class="ts">28 秒前</span></li><li><span class="dot" style="background:#30d158"></span><span class="ev">轮次结束</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#bf5af2"></span><span class="ev">子 Agent 收工</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#5ac8fa"></span><span class="ev">轮次开始</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#30d158"></span><span class="ev">输入已给</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#ffd60a"></span><span class="ev">请求输入</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#ff9f0a"></span><span class="ev">请求批准</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#30d158"></span><span class="ev">轮次结束</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#5ac8fa"></span><span class="ev">轮次开始</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#30d158"></span><span class="ev">轮次结束</span><span class="ts">29 秒前</span></li><li><span class="dot" style="background:#5ac8fa"></span><span class="ev">轮次开始</span><span class="ts">29 秒前</span></li></ul>
+  </div>
+
+  <div class="foot">
+    本页只输出聚合指标 · 不含会话标识 · 用户标识 · 消息内容 · 工具名
+    
+  </div>
+</div>
+</body>
+</html>
