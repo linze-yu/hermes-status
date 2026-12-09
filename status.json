@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-09T15:17:59+08:00",
+  "generated_at": "2026-12-09T15:50:07+08:00",
   "active": 2,
   "today": {
     "date": "2026-12-09",
-    "turns": 44,
+    "turns": 46,
     "sessions": 8,
-    "busy_minutes": 439,
+    "busy_minutes": 451,
     "platforms": {
-      "未知": 44
+      "未知": 46
     }
   },
   "waiting": {
@@ -38,6 +38,36 @@
       "label": "pre_llm_call"
     },
     {
+      "hour": "2026-12-09 15:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-09 15:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-09 15:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-09 15:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-09 15:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-09 15:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
       "hour": "2026-12-09 14:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
@@ -54,36 +84,6 @@
     },
     {
       "hour": "2026-12-09 14:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-09 12:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-09 12:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-09 12:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-09 12:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-09 12:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-09 12:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
