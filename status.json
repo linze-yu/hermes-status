@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-10T10:58:16+08:00",
-  "active": 2,
+  "generated_at": "2026-12-10T11:28:30+08:00",
+  "active": 1,
   "today": {
     "date": "2026-12-10",
-    "turns": 62,
+    "turns": 63,
     "sessions": 5,
-    "busy_minutes": 934,
+    "busy_minutes": 994,
     "platforms": {
-      "未知": 62
+      "未知": 63
     }
   },
   "waiting": {
@@ -18,6 +18,36 @@
   },
   "recent": [
     {
+      "hour": "2026-12-10 11:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-10 11:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-10 11:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-10 11:00",
+      "event": "subagent_stop",
+      "label": "子 Agent 收工"
+    },
+    {
+      "hour": "2026-12-10 11:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-10 11:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
       "hour": "2026-12-10 10:00",
       "event": "on_session_end",
       "label": "会话结束"
@@ -46,36 +76,6 @@
       "hour": "2026-12-10 10:00",
       "event": "on_session_start",
       "label": "会话建立"
-    },
-    {
-      "hour": "2026-12-10 10:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-10 10:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-10 10:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-10 10:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-10 10:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-10 10:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
     },
     {
       "hour": "2026-12-10 10:00",
