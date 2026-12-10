@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-10T09:02:14+08:00",
-  "active": 2,
+  "generated_at": "2026-12-10T09:24:32+08:00",
+  "active": 1,
   "today": {
     "date": "2026-12-10",
-    "turns": 22,
+    "turns": 32,
     "sessions": 3,
-    "busy_minutes": 800,
+    "busy_minutes": 828,
     "platforms": {
-      "未知": 22
+      "未知": 32
     }
   },
   "waiting": {
@@ -19,6 +19,46 @@
   "recent": [
     {
       "hour": "2026-12-10 09:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-10 09:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-10 09:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-10 09:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-10 09:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-10 09:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-10 09:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-10 09:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-10 09:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
@@ -69,53 +109,13 @@
     },
     {
       "hour": "2026-12-10 09:00",
-      "event": "on_session_start",
-      "label": "会话建立"
-    },
-    {
-      "hour": "2026-12-10 08:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2026-12-10 08:00",
+      "hour": "2026-12-10 09:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-10 08:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-10 08:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-10 08:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-10 08:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-10 08:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-10 08:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-10 08:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
     }
   ]
 }
