@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-15T09:22:19+08:00",
-  "active": 1,
+  "generated_at": "2026-12-15T09:45:40+08:00",
+  "active": 2,
   "today": {
     "date": "2026-12-15",
-    "turns": 6,
-    "sessions": 4,
-    "busy_minutes": 1051,
+    "turns": 8,
+    "sessions": 5,
+    "busy_minutes": 1066,
     "platforms": {
-      "未知": 6
+      "未知": 8
     }
   },
   "waiting": {
@@ -19,6 +19,31 @@
   "recent": [
     {
       "hour": "2026-12-15 09:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-15 09:00",
+      "event": "on_session_start",
+      "label": "会话建立"
+    },
+    {
+      "hour": "2026-12-15 09:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-15 09:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-15 09:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-15 09:00",
       "event": "post_compaction",
       "label": "上下文压缩"
     },
@@ -89,31 +114,6 @@
     },
     {
       "hour": "2026-12-15 08:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-15 08:00",
-      "event": "on_session_start",
-      "label": "会话建立"
-    },
-    {
-      "hour": "2026-12-15 08:00",
-      "event": "post_compaction",
-      "label": "上下文压缩"
-    },
-    {
-      "hour": "2026-12-15 08:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-15 08:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-15 07:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     }
