@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-24T19:00:17+08:00",
-  "active": 51,
+  "generated_at": "2026-12-24T19:34:16+08:00",
+  "active": 52,
   "today": {
     "date": "2026-12-24",
-    "turns": 90,
+    "turns": 91,
     "sessions": 34,
     "busy_minutes": 37809,
     "platforms": {
-      "未知": 90
+      "未知": 91
     }
   },
   "waiting": {
@@ -17,6 +17,16 @@
     "blocked_tasks": 2
   },
   "recent": [
+    {
+      "hour": "2026-12-24 19:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-24 19:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
     {
       "hour": "2026-12-24 19:00",
       "event": "on_session_end",
@@ -106,16 +116,6 @@
       "hour": "2026-12-24 18:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-24 18:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-24 18:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
     }
   ]
 }
