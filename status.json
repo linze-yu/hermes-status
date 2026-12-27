@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-27T23:37:27+08:00",
+  "generated_at": "2026-12-27T23:54:36+08:00",
   "active": 56,
   "today": {
     "date": "2026-12-27",
-    "turns": 97,
+    "turns": 99,
     "sessions": 10,
-    "busy_minutes": 166773,
+    "busy_minutes": 167793,
     "platforms": {
-      "未知": 97
+      "未知": 99
     }
   },
   "waiting": {
@@ -43,17 +43,32 @@
       "label": "post_llm_call"
     },
     {
-      "hour": "2026-12-27 22:00",
+      "hour": "2026-12-27 23:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2026-12-27 22:00",
+      "hour": "2026-12-27 23:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2026-12-27 22:00",
+      "hour": "2026-12-27 23:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-27 23:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-27 23:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-27 23:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
     },
@@ -88,34 +103,19 @@
       "label": "post_llm_call"
     },
     {
-      "hour": "2026-12-27 21:00",
+      "hour": "2026-12-27 22:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2026-12-27 21:00",
+      "hour": "2026-12-27 22:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2026-12-27 21:00",
+      "hour": "2026-12-27 22:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-27 21:00",
-      "event": "pre_approval_request",
-      "label": "请求批准"
-    },
-    {
-      "hour": "2026-12-27 21:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-27 21:00",
-      "event": "on_session_end",
-      "label": "会话结束"
     }
   ]
 }
