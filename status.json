@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-27T19:43:23+08:00",
-  "active": 55,
+  "generated_at": "2026-12-27T20:16:17+08:00",
+  "active": 56,
   "today": {
     "date": "2026-12-27",
-    "turns": 86,
-    "sessions": 8,
-    "busy_minutes": 159333,
+    "turns": 89,
+    "sessions": 9,
+    "busy_minutes": 160976,
     "platforms": {
-      "未知": 86
+      "未知": 89
     }
   },
   "waiting": {
@@ -17,6 +17,46 @@
     "blocked_tasks": 2
   },
   "recent": [
+    {
+      "hour": "2026-12-27 20:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-27 20:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-27 20:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-27 20:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-27 20:00",
+      "event": "on_session_start",
+      "label": "会话建立"
+    },
+    {
+      "hour": "2026-12-27 19:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-27 19:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-27 19:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
     {
       "hour": "2026-12-27 19:00",
       "event": "on_session_end",
@@ -76,46 +116,6 @@
       "hour": "2026-12-27 19:00",
       "event": "on_session_end",
       "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-27 19:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-27 19:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-27 19:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-27 19:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-27 19:00",
-      "event": "on_human_input_resolved",
-      "label": "输入已给"
-    },
-    {
-      "hour": "2026-12-27 18:00",
-      "event": "pre_approval_request",
-      "label": "请求批准"
-    },
-    {
-      "hour": "2026-12-27 18:00",
-      "event": "on_human_input_request",
-      "label": "请求输入"
-    },
-    {
-      "hour": "2026-12-27 18:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
     }
   ]
 }
