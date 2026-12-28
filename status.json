@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-28T10:15:54+08:00",
+  "generated_at": "2026-12-28T10:24:55+08:00",
   "active": 57,
   "today": {
     "date": "2026-12-28",
-    "turns": 32,
+    "turns": 34,
     "sessions": 10,
-    "busy_minutes": 25764,
+    "busy_minutes": 27696,
     "platforms": {
-      "未知": 32
+      "未知": 34
     }
   },
   "waiting": {
@@ -43,6 +43,36 @@
       "label": "post_llm_call"
     },
     {
+      "hour": "2026-12-28 10:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-28 10:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-28 10:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-28 10:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-28 10:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-28 10:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
       "hour": "2026-12-28 09:00",
       "event": "pre_approval_request",
       "label": "请求批准"
@@ -51,36 +81,6 @@
       "hour": "2026-12-28 09:00",
       "event": "pre_approval_request",
       "label": "请求批准"
-    },
-    {
-      "hour": "2026-12-28 09:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-28 09:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-28 09:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-28 09:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-28 09:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-28 09:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
     },
     {
       "hour": "2026-12-28 09:00",
