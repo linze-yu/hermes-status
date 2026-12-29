@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2026-12-29T20:09:45+08:00",
-  "active": 62,
+  "generated_at": "2026-12-29T20:50:09+08:00",
+  "active": 63,
   "today": {
     "date": "2026-12-29",
-    "turns": 78,
+    "turns": 81,
     "sessions": 5,
-    "busy_minutes": 95508,
+    "busy_minutes": 96995,
     "platforms": {
-      "未知": 78
+      "未知": 81
     }
   },
   "waiting": {
@@ -19,6 +19,26 @@
   "recent": [
     {
       "hour": "2026-12-29 20:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-29 20:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2026-12-29 20:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2026-12-29 20:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2026-12-29 20:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
@@ -58,17 +78,17 @@
       "label": "post_llm_call"
     },
     {
-      "hour": "2026-12-29 19:00",
+      "hour": "2026-12-29 20:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2026-12-29 19:00",
+      "hour": "2026-12-29 20:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2026-12-29 19:00",
+      "hour": "2026-12-29 20:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
     },
@@ -96,26 +116,6 @@
       "hour": "2026-12-29 19:00",
       "event": "on_session_end",
       "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-29 19:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2026-12-29 19:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2026-12-29 19:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2026-12-29 19:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
     }
   ]
 }
