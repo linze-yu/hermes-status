@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2027-01-01T05:40:40+08:00",
+  "generated_at": "2027-01-01T06:52:46+08:00",
   "active": 64,
   "today": {
     "date": "2027-01-01",
-    "turns": 9,
-    "sessions": 8,
-    "busy_minutes": 19486,
+    "turns": 10,
+    "sessions": 9,
+    "busy_minutes": 21750,
     "platforms": {
-      "未知": 9
+      "未知": 10
     }
   },
   "waiting": {
@@ -18,22 +18,22 @@
   },
   "recent": [
     {
-      "hour": "2027-01-01 05:00",
+      "hour": "2027-01-01 06:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2027-01-01 05:00",
+      "hour": "2027-01-01 06:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
     },
     {
-      "hour": "2027-01-01 05:00",
+      "hour": "2027-01-01 06:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2027-01-01 05:00",
+      "hour": "2027-01-01 06:00",
       "event": "on_session_start",
       "label": "会话建立"
     },
@@ -58,22 +58,22 @@
       "label": "会话建立"
     },
     {
-      "hour": "2027-01-01 04:00",
+      "hour": "2027-01-01 05:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2027-01-01 04:00",
+      "hour": "2027-01-01 05:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
     },
     {
-      "hour": "2027-01-01 04:00",
+      "hour": "2027-01-01 05:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2027-01-01 04:00",
+      "hour": "2027-01-01 05:00",
       "event": "on_session_start",
       "label": "会话建立"
     },
@@ -98,22 +98,22 @@
       "label": "会话建立"
     },
     {
-      "hour": "2027-01-01 03:00",
+      "hour": "2027-01-01 04:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2027-01-01 03:00",
+      "hour": "2027-01-01 04:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
     },
     {
-      "hour": "2027-01-01 03:00",
+      "hour": "2027-01-01 04:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2027-01-01 03:00",
+      "hour": "2027-01-01 04:00",
       "event": "on_session_start",
       "label": "会话建立"
     }
