@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2027-01-03T00:21:17+08:00",
+  "generated_at": "2027-01-03T00:39:01+08:00",
   "active": 65,
   "today": {
     "date": "2027-01-03",
-    "turns": 3,
+    "turns": 6,
     "sessions": 0,
-    "busy_minutes": 4204,
+    "busy_minutes": 8400,
     "platforms": {
-      "未知": 3
+      "未知": 6
     }
   },
   "waiting": {
@@ -63,47 +63,47 @@
       "label": "post_llm_call"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "on_session_end",
       "label": "会话结束"
     },
     {
-      "hour": "2027-01-02 23:00",
+      "hour": "2027-01-03 00:00",
       "event": "post_llm_call",
       "label": "post_llm_call"
     },
