@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2027-01-02T15:38:03+08:00",
-  "active": 65,
+  "generated_at": "2027-01-02T16:24:23+08:00",
+  "active": 64,
   "today": {
     "date": "2027-01-02",
-    "turns": 59,
+    "turns": 60,
     "sessions": 8,
-    "busy_minutes": 104091,
+    "busy_minutes": 106182,
     "platforms": {
-      "未知": 59
+      "未知": 60
     }
   },
   "waiting": {
@@ -17,6 +17,31 @@
     "blocked_tasks": 3
   },
   "recent": [
+    {
+      "hour": "2027-01-02 16:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2027-01-02 16:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2027-01-02 16:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2027-01-02 16:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2027-01-02 16:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
     {
       "hour": "2027-01-02 15:00",
       "event": "pre_approval_request",
@@ -91,31 +116,6 @@
       "hour": "2027-01-02 10:00",
       "event": "on_session_end",
       "label": "会话结束"
-    },
-    {
-      "hour": "2027-01-02 10:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2027-01-02 10:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2027-01-02 10:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2027-01-02 10:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2027-01-02 10:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
     }
   ]
 }
