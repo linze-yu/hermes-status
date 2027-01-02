@@ -1,14 +1,14 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2027-01-02T06:51:20+08:00",
+  "generated_at": "2027-01-02T09:18:20+08:00",
   "active": 64,
   "today": {
     "date": "2027-01-02",
-    "turns": 39,
-    "sessions": 6,
-    "busy_minutes": 88836,
+    "turns": 41,
+    "sessions": 7,
+    "busy_minutes": 90612,
     "platforms": {
-      "未知": 39
+      "未知": 41
     }
   },
   "waiting": {
@@ -18,6 +18,41 @@
   },
   "recent": [
     {
+      "hour": "2027-01-02 09:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2027-01-02 09:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2027-01-02 09:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2027-01-02 09:00",
+      "event": "on_session_end",
+      "label": "会话结束"
+    },
+    {
+      "hour": "2027-01-02 09:00",
+      "event": "post_llm_call",
+      "label": "post_llm_call"
+    },
+    {
+      "hour": "2027-01-02 09:00",
+      "event": "pre_llm_call",
+      "label": "pre_llm_call"
+    },
+    {
+      "hour": "2027-01-02 09:00",
+      "event": "on_session_start",
+      "label": "会话建立"
+    },
+    {
       "hour": "2027-01-02 06:00",
       "event": "on_session_end",
       "label": "会话结束"
@@ -79,41 +114,6 @@
     },
     {
       "hour": "2027-01-02 04:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2027-01-02 04:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2027-01-02 04:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2027-01-02 04:00",
-      "event": "on_session_end",
-      "label": "会话结束"
-    },
-    {
-      "hour": "2027-01-02 04:00",
-      "event": "post_llm_call",
-      "label": "post_llm_call"
-    },
-    {
-      "hour": "2027-01-02 04:00",
-      "event": "pre_llm_call",
-      "label": "pre_llm_call"
-    },
-    {
-      "hour": "2027-01-02 04:00",
-      "event": "on_session_start",
-      "label": "会话建立"
-    },
-    {
-      "hour": "2027-01-02 03:00",
       "event": "on_session_end",
       "label": "会话结束"
     }
