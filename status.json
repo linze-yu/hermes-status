@@ -1,6 +1,6 @@
 {
   "schema": "hermes-agent-status-public/1",
-  "generated_at": "2027-01-02T15:01:46+08:00",
+  "generated_at": "2027-01-02T15:38:03+08:00",
   "active": 65,
   "today": {
     "date": "2027-01-02",
@@ -12,11 +12,16 @@
     }
   },
   "waiting": {
-    "approval_requests": 71,
+    "approval_requests": 72,
     "human_input_requests": 0,
     "blocked_tasks": 3
   },
   "recent": [
+    {
+      "hour": "2027-01-02 15:00",
+      "event": "pre_approval_request",
+      "label": "请求批准"
+    },
     {
       "hour": "2027-01-02 15:00",
       "event": "pre_llm_call",
@@ -111,11 +116,6 @@
       "hour": "2027-01-02 10:00",
       "event": "pre_llm_call",
       "label": "pre_llm_call"
-    },
-    {
-      "hour": "2027-01-02 10:00",
-      "event": "on_session_end",
-      "label": "会话结束"
     }
   ]
 }
